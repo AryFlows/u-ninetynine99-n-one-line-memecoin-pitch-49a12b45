@@ -2,7 +2,7 @@ import os as _os
 
 COIN_NAME = "MicrowaveSecond"
 TICKER = "$0:01"
-PITCH = "the first coin built on the last second nobody lets finish, so every holder stops one beep before disaster."
+PITCH = "the first coin backed one-to-one by the last second nobody lets finish, so every holder stops one beep before disaster."
 ENTRY = f"{COIN_NAME} ({TICKER}): {PITCH}"
 
 _out_dir = _os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")

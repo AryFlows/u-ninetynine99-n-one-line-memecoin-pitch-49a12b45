@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45/AryFlows/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45/rank.svg)](https://make.fun/bounty/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-ninetynine99-n-one-line-memecoin-pitch-49a12b45)
 [![reward](https://make.fun/badge/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45/AryFlows/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45/reward.svg)](https://make.fun/bounty/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45?utm_source=github&utm_medium=readme&utm_campaign=u-ninetynine99-n-one-line-memecoin-pitch-49a12b45)
 
-MicrowaveSecond ($0:01) — a fictional memecoin pitch for the make.fun One-Line Memecoin Pitch bounty: the first coin built on the last second nobody lets finish, so every holder stops one beep before disaster.
+MicrowaveSecond ($0:01) — a fictional memecoin pitch for the make.fun One-Line Memecoin Pitch bounty: the first coin backed one-to-one by the last second nobody lets finish, so every holder stops one beep before disaster.
 
 ## Run it
 
